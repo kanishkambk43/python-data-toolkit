@@ -100,7 +100,7 @@ print(pd.concat([class_a, class_b], ignore_index=True))
 
 # 10. Concatenate DataFrames horizontally
 # axis=1 places columns side by side.
-#concatinates the things
+
 
 
 print("\nHorizontal Concatenation:")
